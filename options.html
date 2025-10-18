@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KarthikG Smart Assistant - Settings</title>
+    <meta name="manifest.open_in_tab" content="true">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/chunks/options-CCPQeLK_.js"></script>
+    <link rel="modulepreload" crossorigin href="/chunks/globals-C-mmgfZ1.js">
+    <link rel="modulepreload" crossorigin href="/chunks/switch-KDbhL1-R.js">
+    <link rel="modulepreload" crossorigin href="/chunks/sonner-CBAiPEnv.js">
+    <link rel="stylesheet" crossorigin href="/assets/globals-Of3_quX5.css">
+    <link rel="stylesheet" href="/assets/custom.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Replace  logo link with a textual brand to avoid editing the compiled bundle
+      (function(){
+        function replaceLogo(){
+          try{
+            const links = document.querySelectorAll('a[href]');
+            for(const a of links){
+              const href = a.getAttribute('href');
+              if(!href) continue;
+              if(href.includes('speedyapply.com')){
+                // create brand span
+                const span = document.createElement('span');
+                span.className = 'brand';
+                span.textContent = 'Karthik Externsion';
+                // replace only if this anchor contains an svg/logo or is in a nav
+                const inNav = a.closest('nav') || a.closest('[role="navigation"]');
+                const hasLogoChild = a.querySelector('svg') || a.querySelector('img');
+                if(inNav || hasLogoChild){
+                  a.replaceWith(span);
+                  return; // done
+                }
+              }
+            }
+          }catch(e){console.error('brand-replace',e)}
+        }
+        if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',replaceLogo);else replaceLogo();
+      })();
+    </script>
+  </body>
+</html>
